@@ -1,0 +1,10 @@
+{
+  "defaults": {
+    "max_questions": 8,
+    "points_per_hit": 1,
+    "extra_guesses": 2,
+    "question_char_limit": 50,
+    "allow_early": true,
+    "answer_mode": "layered"
+  }
+}
