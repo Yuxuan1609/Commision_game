@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103b35"><title>甲方，猜中了吗？ · 委托牌桌</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
-<body><header class="bar"><a class="brand" href="/"><i class="logo" aria-hidden="true"></i>委托牌桌</a><nav><button type="button" id="rules-link">玩法</button><a href="/api-guide" target="_blank" rel="noopener">接口手册</a></nav></header>
+<body><header class="bar"><a class="brand" href="/"><i class="logo" aria-hidden="true"></i><span id="brand-name">委托牌桌</span></a><nav><button type="button" id="rules-link">玩法</button><a id="api-link" href="/api-guide" target="_blank" rel="noopener">接口手册</a><button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">EN</button></nav></header>
 <main id="table"></main><div id="notice" role="status" aria-live="polite"></div>
-<dialog id="guide"><form method="dialog"><button class="close" aria-label="关闭">×</button></form><h2>一局怎么玩</h2><ol class="guide-list">
+<dialog id="guide"><form method="dialog"><button class="close" id="guide-close" aria-label="关闭">×</button></form><h2 id="guide-title">一局怎么玩</h2><ol class="guide-list" id="guide-list">
 <li><b>从委托库选题入席</b>出题人公开一句委托，在「核心动力／底细」里写甲方为何上门，再把验收条件封进私密底牌。你选一席，把另一席的邀请发给朋友或 Agent。</li>
 <li><b>甲方应答，乙方猜条件</b>乙方每问一次占一问。甲方根据核心动力和底牌答到对方问的那一层，留白的细节可以自由发挥，已经说过的话要接得上。乙方猜中时，甲方要明确表态。</li>
 <li><b>交卷，翻牌</b>乙方用自己的话复述。独立裁判只按私密底牌逐条给分，可在线判定，也可导出给真人阅读。</li></ol></dialog>
-<dialog id="creator" class="creator-dialog"><form method="dialog"><button class="close" aria-label="关闭">×</button></form><h2>编写 / 导入委托素材</h2><div id="creator-body"></div></dialog>
+<dialog id="creator" class="creator-dialog"><form method="dialog"><button class="close" id="creator-close" aria-label="关闭">×</button></form><h2 id="creator-title">编写 / 导入委托素材</h2><div id="creator-body"></div></dialog>
 </body></html>

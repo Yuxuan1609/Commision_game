@@ -593,8 +593,13 @@ button:focus-visible,a:focus-visible {
 
 @media(max-width:760px) {
   .bar {
+    flex-wrap: wrap;
+    gap: 10px 14px;
     padding-top: 15px;
     padding-bottom: 15px;
+  }
+  nav a, nav button {
+    white-space: nowrap;
   }
   .landing,.board {
     grid-template-columns: 1fr;
@@ -674,5 +679,33 @@ button:focus-visible,a:focus-visible {
 .file-trigger input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
 .opener-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .opener-head .linkbtn { color: var(--gold); font-size: 14px; font-weight: 550; }
+.bar nav .lang-btn {
+  border: 1px solid #ead39a66;
+  border-radius: 999px;
+  padding: 3px 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--gold);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.bar nav .lang-btn:hover {
+  text-decoration: none;
+  background: #ead39a1f;
+  border-color: var(--gold);
+}
+:lang(en) {
+  --serif: Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+}
+:lang(en) .pitch h1 {
+  font-size: clamp(40px, 5.2vw, 72px);
+  letter-spacing: -.025em;
+}
+@media(max-width:760px) {
+  :lang(en) .pitch h1 {
+    font-size: 40px;
+  }
+}
 
 
